@@ -1,18 +1,15 @@
 # Online Food Ordering System
 
-Browse food items and manage orders.
+A beginner-friendly working demo.
 
-## Technologies
+## Technology
 HTML, CSS, JavaScript
 
-## Project status
-Starter repository structure. Add your implementation and screenshots here.
+## Files
+index.html, style.css, script.js
 
-## How to run
-Add the project-specific setup and run instructions after implementing the project.
+## Run
+Open index.html in a modern browser.
 
-## Features
-- Add the main features of your project here.
-
-## Author
-Add your name here.
+## Notes
+This is an educational demo. Review the code and customize it before publishing.
